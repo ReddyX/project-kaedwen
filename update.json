@@ -1,0 +1,114 @@
+{
+  "version": "1",
+  "packs": {
+    "1": {
+      "parts": [
+        {
+          "name": "kaedwen-files-1.pack.001",
+          "size": 28287
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "Mods\\modKaedwen\\content\\scripts\\local\\kaedwen_console.ws",
+      "size": 1560,
+      "sha256": "3216B335C7AF49693AFE5EB66BB7227F83584C519385420E2B763852623E0F32",
+      "full": {
+        "pack": "1",
+        "offset": 0,
+        "length": 599
+      },
+      "patches": []
+    },
+    {
+      "path": "Mods\\modKaedwen\\content\\scripts\\local\\kaedwen_devtools.ws",
+      "size": 9370,
+      "sha256": "378860FB52C630F66B06C1B6514C83217C74FAC954D65E2529137B4211FEECFB",
+      "full": {
+        "pack": "1",
+        "offset": 599,
+        "length": 2970
+      },
+      "patches": []
+    },
+    {
+      "path": "Mods\\modKaedwen\\content\\scripts\\local\\kaedwen_horse.ws",
+      "size": 1751,
+      "sha256": "A97528E9A661094D2BF7B9F35874B3B8BB2E13DA2DE3B4733CCA80F0AE8A91D4",
+      "full": {
+        "pack": "1",
+        "offset": 3569,
+        "length": 880
+      },
+      "patches": []
+    },
+    {
+      "path": "Mods\\modKaedwen\\content\\scripts\\local\\kaedwen_mainmenu.ws",
+      "size": 15135,
+      "sha256": "5492C40F0200352715CAAC1556BD54B77CAAA91DBC1D48FD437BFCF64D6B32B7",
+      "full": {
+        "pack": "1",
+        "offset": 4449,
+        "length": 3999
+      },
+      "patches": []
+    },
+    {
+      "path": "Mods\\modKaedwen\\content\\scripts\\local\\kaedwen_map.ws",
+      "size": 1823,
+      "sha256": "616C5ACE343584327FE0BF37BC2D89439BC710A387DD48CA1649EB90471B6BE3",
+      "full": {
+        "pack": "1",
+        "offset": 8448,
+        "length": 851
+      },
+      "patches": []
+    },
+    {
+      "path": "Mods\\modKaedwen\\content\\scripts\\local\\kaedwen_music.ws",
+      "size": 1466,
+      "sha256": "9645DA59AFBDDA1CAF01CBB4729432B02478882C9BFE942D04A28F84B978D544",
+      "full": {
+        "pack": "1",
+        "offset": 9299,
+        "length": 661
+      },
+      "patches": []
+    },
+    {
+      "path": "Mods\\modKaedwen\\content\\scripts\\local\\kaedwen_strings.ws",
+      "size": 83320,
+      "sha256": "6A3E991BCCC7674936BF96B1360E510585C97ACD389299D3008CED7C87E1254F",
+      "full": {
+        "pack": "1",
+        "offset": 9960,
+        "length": 15516
+      },
+      "patches": []
+    },
+    {
+      "path": "Mods\\modKaedwen\\content\\scripts\\local\\kaedwen_testsession.ws",
+      "size": 7215,
+      "sha256": "5BFC8426101B16ECD5FB153D1A4A2D7075D8B15A4386BC9B8930AFB45B9F80F6",
+      "full": {
+        "pack": "1",
+        "offset": 25476,
+        "length": 2691
+      },
+      "patches": []
+    },
+    {
+      "path": "Mods\\modKaedwen\\content\\scripts\\local\\kaedwen_version.ws",
+      "size": 128,
+      "sha256": "574E325E96CB280B0D1D4F012AD15DD906BDCA8CB553F2E82C8AE1E26928BE09",
+      "full": {
+        "pack": "1",
+        "offset": 28167,
+        "length": 120
+      },
+      "patches": []
+    }
+  ]
+}
